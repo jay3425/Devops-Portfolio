@@ -25,4 +25,13 @@ export const certificates: Certificate[] = [
     url: 'https://courses.cognitiveclass.ai/certificates/9aeeb3dfdae346bb9f7e41dd197da198', // optional
     image: '/docker-essentials.jpg',   // optional
   },
+      {
+    id: 'aws-solutions-architect',                 // unique, no spaces
+    title: 'AWS Certified Solution Architect Associate Certification - Self Paced',
+    issuer: 'GeeksforGeeks',
+    date: 'Nov 2026',
+    credentialId: 'a9972f3d92f1e7eec2897ff0459831a6',   // optional
+    url: 'https://media.geeksforgeeks.org/courses/certificates/a9972f3d92f1e7eec2897ff0459831a6.pdf', // optional
+    image: '/aws-solutions-architect.jpg',   // optional
+  },
 ]
